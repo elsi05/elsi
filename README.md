@@ -1,4 +1,4 @@
-Hi there, I'm Elsabet  , 🎓 5th Year Computer Science and Engeenering  Student .
+Hi there, I'm Elsi  , 🎓 5th Year Computer Science and Engeenering  Student .
 I am a passionate Computer Science student currently wrapping up my final year.
 I enjoy the challenge of building complex systems—from the low-level logic of compilers to the architecture of distributed systems.
 Beyond coding, I have a strong interest in entrepreneurship and graphic design. 
